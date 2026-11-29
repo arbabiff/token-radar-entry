@@ -1,0 +1,6 @@
+{
+  "name": "token-radar-entry",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" }
+}
